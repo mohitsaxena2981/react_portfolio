@@ -1,0 +1,170 @@
+.projects {
+  background: var(--bg-surface);
+}
+
+/* Filter Buttons */
+.filters {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.filterBtn {
+  position: relative;
+  padding: 8px 22px;
+  border-radius: var(--radius-full);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: var(--transition-smooth);
+  overflow: hidden;
+}
+.filterBtn:hover {
+  color: var(--text-primary);
+  border-color: var(--border-accent);
+}
+.filterActive {
+  color: #fff !important;
+  border-color: transparent !important;
+  background: var(--accent-gradient) !important;
+}
+.filterIndicator {
+  position: absolute;
+  inset: 0;
+  background: var(--accent-gradient);
+  z-index: -1;
+  border-radius: var(--radius-full);
+}
+
+/* Projects Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Project Card */
+.card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+  cursor: default;
+  transition: border-color 0.3s ease;
+}
+.card:hover {
+  border-color: var(--border-accent);
+}
+
+/* Gradient glow overlay on hover */
+.cardGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(108, 99, 255, 0.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Top row */
+.top {
+  display: flex;
+  align-items: center;
+  gap: auto;
+}
+
+.projectIcon {
+  font-size: 2rem;
+  margin-right: auto;
+}
+
+.featuredBadge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  background: rgba(0, 212, 170, 0.15);
+  color: var(--accent-secondary);
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(0, 212, 170, 0.3);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-right: 8px;
+}
+
+.links {
+  display: flex;
+  gap: 8px;
+}
+.iconLink {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+.iconLink:hover {
+  color: var(--accent-primary);
+  border-color: var(--border-accent);
+  background: var(--accent-glow);
+  transform: scale(1.1);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.description {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bottom {
+  margin-top: 4px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+.liveBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  transition: gap 0.2s ease;
+}
+.liveBtn:hover {
+  gap: 10px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
