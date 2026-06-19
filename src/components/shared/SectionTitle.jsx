@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import styles from "./SectionTitle.module.css";
+import styles from "./SectionTitle.module.scss";
 
 export default function SectionTitle({ subtitle, title, align = "center" }) {
   return (

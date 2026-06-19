@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FiDownload, FiMail } from "react-icons/fi";
 import SectionTitle from "../shared/SectionTitle";
 import { personalInfo } from "../../data/portfolioData";
-import styles from "./About.module.css";
+import styles from "./About.module.scss";
 
 const containerVariants = {
   hidden: {},

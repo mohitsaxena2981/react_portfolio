@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import SectionTitle from "../shared/SectionTitle";
 import ProjectCard from "./ProjectCard";
 import { projects } from "../../data/portfolioData";
-import styles from "./Projects.module.css";
+import styles from "./Projects.module.scss";
 
 const FILTERS = ["All", "React", "JavaScript", "HTML/CSS"];
 

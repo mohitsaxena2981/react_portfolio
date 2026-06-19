@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FiBriefcase, FiBook } from "react-icons/fi";
 import SectionTitle from "../shared/SectionTitle";
 import { experience } from "../../data/portfolioData";
-import styles from "./Experience.module.css";
+import styles from "./Experience.module.scss";
 
 // Split experience into work and education groups
 const workItems = experience.filter((e) => e.type === "work" || e.type === "internship");

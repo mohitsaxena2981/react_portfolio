@@ -1,7 +1,7 @@
 import { FiGithub, FiLinkedin, FiHeart } from "react-icons/fi";
 import { SiLeetcode, SiCodechef, SiCodeforces, SiHackerrank } from "react-icons/si";
 import { socialLinks } from "../../data/portfolioData";
-import styles from "./Footer.module.css";
+import styles from "./Footer.module.scss";
 
 const codingProfiles = [
   { icon: SiLeetcode, href: socialLinks.leetcode, label: "LeetCode" },

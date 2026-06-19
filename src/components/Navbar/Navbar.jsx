@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { FiSun, FiMoon, FiMenu, FiX } from "react-icons/fi";
 import { useTheme } from "../../context/ThemeContext";
 import { navLinks } from "../../data/portfolioData";
-import styles from "./Navbar.module.css";
+import styles from "./Navbar.module.scss";
 
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();

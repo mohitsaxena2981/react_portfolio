@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FiExternalLink, FiCheckCircle } from "react-icons/fi";
 import SectionTitle from "../shared/SectionTitle";
 import { certifications } from "../../data/portfolioData";
-import styles from "./Certifications.module.css";
+import styles from "./Certifications.module.scss";
 
 // Render the correct issuer icon based on cert data
 function IssuerIcon({ cert }) {

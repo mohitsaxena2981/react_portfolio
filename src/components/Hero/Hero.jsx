@@ -3,7 +3,7 @@ import { FiGithub, FiLinkedin, FiDownload, FiArrowDown } from "react-icons/fi";
 import { SiLeetcode, SiHackerrank, SiCodechef } from "react-icons/si";
 import { useTypingEffect } from "../../hooks/useTypingEffect";
 import { personalInfo, socialLinks } from "../../data/portfolioData";
-import styles from "./Hero.module.css";
+import styles from "./Hero.module.scss";
 
 const socialIcons = [
   { icon: FiGithub, href: socialLinks.github, label: "GitHub" },

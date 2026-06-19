@@ -4,7 +4,7 @@ import { FiUser, FiMail, FiMapPin, FiSend, FiGithub, FiLinkedin } from "react-ic
 import { SiLeetcode, SiHackerrank } from "react-icons/si";
 import SectionTitle from "../shared/SectionTitle";
 import { personalInfo, socialLinks } from "../../data/portfolioData";
-import styles from "./Contact.module.css";
+import styles from "./Contact.module.scss";
 
 const contactInfo = [
   { icon: FiUser, label: "Name", value: personalInfo.name },

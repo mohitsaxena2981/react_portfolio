@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FiExternalLink, FiGithub } from "react-icons/fi";
-import styles from "./Projects.module.css";
+import styles from "./Projects.module.scss";
 
 export default function ProjectCard({ project, index }) {
   const [hovered, setHovered] = useState(false);

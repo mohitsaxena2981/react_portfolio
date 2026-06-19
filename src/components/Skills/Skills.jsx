@@ -6,7 +6,7 @@ import {
   SiNpm, SiPostman, SiPython,
 } from "react-icons/si";
 import SectionTitle from "../shared/SectionTitle";
-import styles from "./Skills.module.css";
+import styles from "./Skills.module.scss";
 
 // Each skill has the icon component directly embedded — avoids dynamic map issues
 const frontendSkills = [
